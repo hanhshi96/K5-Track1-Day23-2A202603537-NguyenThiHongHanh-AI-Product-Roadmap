@@ -8,13 +8,13 @@ Mẫu câu: *Ta tin rằng [làm X] cho [ai] sẽ [đạt kết quả Y]. Ta bi�
 
 | # | Việc, cho ai | Kết quả muốn đạt | Giả thuyết: Ta tin rằng … sẽ … | Chỉ số, ngưỡng, ngày kiểm chứng |
 |---|---|---|---|---|
-| 1 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 5 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 6 | | | | |
-| 7 | | | | |
+| 1 | Xây bộ đề chuẩn 200 CV (vị trí bán hàng, thu ngân, quản lý cửa hàng), cho nhân sự chuỗi bán lẻ | Đo được AI chấm đúng đến đâu trước khi dùng thật (nối chỉ số đầu vào 1) | Ta tin rằng bộ đề 200 CV có đáp án do 2 nhân sự gắn nhãn độc lập sẽ cho phép đo độ khớp của AI trước khi bật cho khách | 2 người chấm khớp nhau ≥ 90% trên 200 CV, trước ngày 30 |
+| 2 | Phân loại rủi ro tuyển dụng AI và ẩn danh PII (họ tên, ảnh, ngày sinh, giới tính, địa chỉ), cho nhân sự chuỗi bán lẻ | AI chấm CV mà không nhìn thấy thông tin dễ gây phân biệt đối xử | Ta tin rằng bước ẩn danh tự động trước khi chấm sẽ loại bỏ thông tin cá nhân khỏi dữ liệu AI nhìn thấy | 0 trường PII lọt qua khi kiểm tay 100 CV (lỗi thật dưới khoảng 3%), trước ngày 30 |
+| 3 | Làm bộ bằng chứng đánh giá và kiểm soát thiên vị, cho nhân sự chuỗi bán lẻ | Biết AI có chấm lệch theo nhóm ứng viên không | Ta tin rằng so sánh tỷ lệ đạt theo giới tính và độ tuổi trên bộ đề sẽ phát hiện thiên vị trước khi AI chạy thật | Chênh lệch tỷ lệ đạt giữa các nhóm ≤ 5 điểm phần trăm trên 200 CV, trước ngày 60 |
+| 4 | Gợi ý chấm điểm CV theo khung năng lực riêng của chuỗi, kèm trích dẫn đoạn trong CV, cho nhân sự chuỗi bán lẻ | Nhân sự xem CV nhanh hơn mà vẫn đúng (nối chỉ số đầu vào 1, 2, 3) | Ta tin rằng điểm gợi ý kèm trích dẫn sẽ giúp nhân sự chấm nhanh hơn mà không giảm độ chính xác | Điểm AI khớp kết luận nhân sự ≥ 85% trên 200 CV, 95% gợi ý có trích dẫn đúng, thời gian xem CV giảm ≥ 40%, trước ngày 60 |
+| 5 | Tạo bộ câu hỏi phỏng vấn sơ bộ theo lỗ hổng trong CV, cho nhân sự chuỗi bán lẻ | Nhân sự không phải tự soạn câu hỏi cho từng ứng viên | Ta tin rằng câu hỏi tạo từ lỗ hổng trong CV (khoảng trống thời gian, kinh nghiệm chưa rõ) sẽ dùng được ngay trong phỏng vấn sơ bộ | ≥ 80% câu hỏi được nhân sự đánh giá dùng được, không sửa hoặc sửa nhẹ, trên 50 CV, trước ngày 90 |
+| 6 | Tự động phân loại nhóm CV đạt hoặc không đạt rõ ràng, cho nhân sự chuỗi bán lẻ | Giảm số CV nhân sự phải xem tay | Ta tin rằng AI tự xử lý được các CV hiển nhiên đạt hoặc hiển nhiên không đạt sẽ giảm khối lượng xem tay mà không loại nhầm người đạt | AI tự xử lý ≥ 40% CV, loại nhầm ứng viên đạt ≤ 3% (kiểm trên 100 CV đạt), trước ngày 90 |
+| 7 | Tóm tắt mô tả công việc (JD) và soạn email phản hồi mẫu, cho nhân sự chuỗi bán lẻ | Giảm thời gian làm việc hành chính xung quanh sàng lọc | Ta tin rằng bản nháp tóm tắt JD và email phản hồi sẽ rút ngắn việc soạn thảo cho nhân sự | Nhân sự chỉ sửa < 20% nội dung bản nháp trên 30 email, trước ngày 120 |
 | 8 | | | | |
 | 9 | | | | |
 | 10 | | | | |
@@ -25,15 +25,15 @@ Cột **Điểm** và **Hạng** để trống: chạy `python3 scripts/tinh_die
 
 | # | Độ phủ (1–5) | Tác động (1–5) | Tự tin (0,5 / 0,8 / 1) | Công sức (1–5) | Sẵn sàng dữ liệu (0–1) | Sẵn sàng đánh giá (0–1) | Rủi ro bị nuốt (0–1) | Điểm | Hạng | Chọn | Lý do |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | | | | | | | | | | | |
-| 2 | | | | | | | | | | | |
-| 3 | | | | | | | | | | | |
-| 4 | | | | | | | | | | | |
-| 5 | | | | | | | | | | | |
-| 6 | | | | | | | | | | | |
-| 7 | | | | | | | | | | | |
+| 1 | 4 | 4 | 0,8 | 3 | 0,3 | 0,2 | 0,2 | 2,40 | 2 | Tự làm | Dữ liệu riêng, mô hình nền không làm thay được (nuốt 0,2); chưa có bộ đề thì mọi cổng đánh giá khác không đo được |
+| 2 | 4 | 4 | 0,8 | 2 | 0,3 | 0,2 | 0,2 | 3,60 | 1 | Tự làm | Dựa trên quy trình riêng của chuỗi; cần xong trước khi AI nhìn thấy CV thật, và là điều kiện để lên Mức 2 |
+| 3 | 4 | 3 | 0,5 | 3 | 0,3 | 0,2 | 0,2 | 1,13 | 6 | Tự làm | Dù hạng 6, phải làm cùng việc 1 vì kiểm soát thiên vị cần chạy trên bộ đề; đưa lên tầng Bây giờ (đổi thứ tự) |
+| 4 | 5 | 5 | 0,5 | 4 | 0,3 | 0,2 | 0,5 | 1,46 | 4 | Tự làm | Phần khác biệt: khung năng lực riêng của chuỗi; chờ bộ đề (việc 1) xong mới thử được |
+| 5 | 4 | 3 | 0,5 | 3 | 0,3 | 0,2 | 0,6 | 0,88 | 7 | Chờ | Điểm thấp nhất, rủi ro bị nuốt 0,6; chờ việc 4 xong. Xem lại ngày 90 |
+| 6 | 5 | 4 | 0,5 | 4 | 0,3 | 0,2 | 0,4 | 1,25 | 5 | Chờ | Rủi ro pháp lý cao nếu loại nhầm người đạt; chờ việc 4 đạt cổng. Xem lại ngày 90 |
+| 7 | 3 | 2 | 0,8 | 1 | 0,5 | 0,2 | 0,8 | 1,94 | 3 | Mua | Việc chung, rủi ro bị nuốt 0,8; chat AI sẵn có đã làm khá tốt, không đáng tự xây. Đổi cách xử lý dù hạng 3 |
 | 8 | | | | | | | | | | | |
 | 9 | | | | | | | | | | | |
 | 10 | | | | | | | | | | | |
 
-- Vì sao việc hạng 1 đứng đầu: <!-- Điền: 1–2 câu, dẫn về hệ số nào -->
+- Vì sao việc hạng 1 đứng đầu: Việc 2 (ẩn danh PII, phân loại rủi ro) đứng đầu vì công sức thấp (2) trong khi tác động cao (4) và tự tin 0,8, lại còn rủi ro bị nuốt thấp (0,2) vì dựa trên quy trình riêng của chuỗi.

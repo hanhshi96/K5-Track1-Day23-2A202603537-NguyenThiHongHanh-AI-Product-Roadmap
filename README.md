@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Thị Hồng Hạnh
+- Mã học viên: 2A202603537
+- Lớp: Lớp 3 Track 1
+- Sản phẩm AI: Trợ lý AI sàng lọc CV và tạo câu hỏi phỏng vấn sơ bộ theo khung năng lực riêng, dành cho bộ phận nhân sự của chuỗi cửa hàng bán lẻ quy mô vừa và nhỏ (SME).
 
 | Nhiệm vụ | File |
 |---|---|
